@@ -24,6 +24,8 @@ Działa tylko na Twoim komputerze. Rekordboxa tylko czyta, nic w nim nie zmienia
    Jeśli coś przerwie instalację, uruchom start.bat jeszcze raz.
 
 ## Uruchamianie
+Aplikacja **sama się aktualizuje**: przy każdym uruchomieniu start.bat sprawdza, czy na tej stronie jest nowa wersja, i ją pobiera (Twoje oceny zostają). Kto ma paczkę sprzed 8.12.2026 wieczorem, musi raz pobrać ją ręcznie.
+
 Dwa razy **start.bat**. Czarnego okna nie zamykaj, dopóki korzystasz z aplikacji – zamknięcie okna wyłącza aplikację.
 
 ## Pierwsze kroki
