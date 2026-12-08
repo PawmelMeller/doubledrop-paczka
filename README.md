@@ -19,6 +19,8 @@ Działa tylko na Twoim komputerze. Rekordboxa tylko czyta, nic w nim nie zmienia
 3. Jeśli Windows pokaże „System Windows ochronił ten komputer”: **Więcej informacji** → **Uruchom mimo to**.
 4. Za pierwszym razem czarne okno samo pobiera ok. 1,5 GB (Python, biblioteki, model rozpoznawania klimatu)
    i instaluje. Zwykle 5–20 minut, zależnie od internetu. Potem otworzy się przeglądarka z aplikacją.
+   **Po pobraniu modelu (100%) okno przez 1–2 minuty nic nie pisze – to normalne, nie zamykaj go.**
+   Koniec instalacji widać po napisie „Instalacja zakonczona”.
    Jeśli coś przerwie instalację, uruchom start.bat jeszcze raz.
 
 ## Uruchamianie
