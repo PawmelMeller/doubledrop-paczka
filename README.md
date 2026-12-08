@@ -27,7 +27,7 @@ Działa tylko na Twoim komputerze. Rekordboxa tylko czyta, nic w nim nie zmienia
 Dwa razy **start.bat**. Czarnego okna nie zamykaj, dopóki korzystasz z aplikacji – zamknięcie okna wyłącza aplikację.
 
 ## Pierwsze kroki
-1. Kliknij **import z Rekordboxa** (przycisk w nagłówku). Aplikacja sama znajdzie bazę Rekordboxa,
+1. Kliknij **Import z Rekordboxa** (przy pierwszym uruchomieniu ten przycisk na górze świeci i pulsuje). Aplikacja sama znajdzie bazę Rekordboxa,
    wczyta bibliotekę i przeanalizuje kawałki: drop, tonację, 4x4 i klimat.
    **To trwa ok. 20–30 s na kawałek** (500 kawałków ≈ 3–4 godziny), ale tylko raz. Można w tym czasie
    korzystać z komputera; postęp widać na przycisku. Po przerwaniu analiza wznowi się od miejsca, w którym stanęła.
