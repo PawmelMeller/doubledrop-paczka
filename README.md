@@ -9,7 +9,7 @@ Działa tylko na Twoim komputerze. Rekordboxa tylko czyta, nic w nim nie zmienia
 **[DoubleDrop-test.zip](https://github.com/PawmelMeller/doubledrop-paczka/raw/main/DoubleDrop-test.zip)** (ok. 50 KB, resztę aplikacja pobierze sama)
 
 ## Czego potrzebujesz
-- Windows 10 lub 11
+- Windows 10 lub 11 albo Mac (macOS 12+, wersja na Maca jest świeża i dopiero testowana)
 - Rekordbox 6 lub 7 z przeanalizowaną biblioteką (najlepiej z analizą fraz)
 - internet przy pierwszym uruchomieniu i ok. 2 GB wolnego miejsca
 
@@ -46,3 +46,6 @@ Oceny i analiza: `C:\Users\<Ty>\DoubleDrop`. Żeby wszystko usunąć, skasuj ten
 
 ## Coś nie działa?
 Zrób zdjęcie czarnego okna (albo ekranu) i wyślij mi. Napisz też, jaką masz wersję Rekordboxa.
+
+## Mac
+Po rozpakowaniu kliknij **prawym** na `start.command` → **Otwórz** → **Otwórz**. Reszta jak wyżej (instrukcja: `INSTRUKCJA-mac.txt`). Jeśli coś pójdzie nie tak, zrób zrzut okna Terminala i wyślij.
